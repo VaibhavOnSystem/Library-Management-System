@@ -35,7 +35,6 @@ app.get("/", (req, res) => {
     res.send("API is running...");
   });
   
-  const PORT = process.env.PORT || 5000;
 const uri = process.env.MONGO_URI;
 
  /* app.listen(PORT, () => {
